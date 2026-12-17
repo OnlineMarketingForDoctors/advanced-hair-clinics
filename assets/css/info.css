@@ -231,3 +231,45 @@
   .iw-stats { grid-template-columns: 1fr 1fr; }
   .tcard a { grid-template-columns: 96px minmax(0, 1fr); }
 }
+
+/* ==========================================================
+   Hair loss treatment: SEO content (Nov 2026)
+   ========================================================== */
+/* At a glance + comparison tables */
+.glance { max-width: var(--max); margin: 0 auto; padding: clamp(80px, 9vw, 130px) var(--gutter) 0; }
+.glance-head { margin-bottom: clamp(22px, 3vw, 34px); }
+.hl-table-wrap { overflow-x: auto; background: var(--paper); border-radius: var(--r-lg); box-shadow: 0 1px 0 var(--mist), var(--shadow-md); }
+.hl-table { width: 100%; border-collapse: collapse; font-size: 15.5px; line-height: 1.5; }
+.hl-table th, .hl-table td { text-align: left; vertical-align: top; padding: 16px 22px; border-top: 1px solid var(--mist); }
+.hl-table thead th { border-top: 0; background: var(--ink); color: #fff; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.hl-table tbody th { width: 24%; font-weight: 800; color: var(--teal-deep); }
+.hl-table td { color: var(--slate); }
+.hl-table tbody tr:nth-child(even) { background: rgba(244,243,248,.6); }
+.hl-table-4 { min-width: 720px; }
+.hl-table-4 tbody th { width: 22%; color: var(--ink); }
+.hl-table-4 tbody tr:last-child td, .hl-table-4 tbody tr:nth-child(5) td { color: var(--ink); }
+.hl-table-4 tbody tr:nth-child(5) { background: rgba(17,163,182,.08); }
+.glance-note { margin-top: clamp(18px, 2vw, 24px); color: var(--slate); font-size: 17px; max-width: 52em; }
+
+/* Notes added under existing sections */
+.cycle-after { margin-top: clamp(20px, 2.4vw, 28px); display: grid; gap: 12px; max-width: 56em; color: var(--slate); font-size: 17px; }
+.cycle-after p:first-child { color: var(--ink); font-weight: 600; }
+.causes-note, .diag-note { margin-top: clamp(20px, 2.4vw, 28px); padding: 16px 20px; border-radius: var(--r-md); background: rgba(17,163,182,.08); border-left: 3px solid var(--teal); color: var(--ink); font-weight: 600; font-size: 16px; max-width: 60em; }
+.prev-list { display: grid; gap: 10px; }
+.prev-list li { position: relative; padding-left: 28px; color: var(--slate); font-size: 16px; line-height: 1.55; }
+.prev-list li::before { content: ""; position: absolute; left: 0; top: .2em; width: 18px; height: 18px; border-radius: 50%; background: var(--grad-teal); -webkit-mask: radial-gradient(circle, #000 32%, transparent 34%); mask: radial-gradient(circle, #000 32%, transparent 34%); }
+.prev-text .prev-note { color: var(--ink) !important; font-weight: 600; }
+
+/* Causes: original detail kept behind "Read more" */
+.cause-more summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 15px; color: var(--teal-deep); }
+.cause-more summary::-webkit-details-marker { display: none; }
+.cause-more summary::after { content: ""; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translate(-2px, -2px); transition: transform .3s; }
+.cause-more[open] summary::after { transform: rotate(-135deg) translate(-2px, -2px); }
+.cause-more .cm-close, .cause-more[open] .cm-open { display: none; }
+.cause-more[open] .cm-close { display: inline; }
+.cause-more-body { display: grid; gap: 12px; margin-top: 12px; }
+
+@media (max-width: 760px) {
+  .hl-table th, .hl-table td { padding: 13px 14px; font-size: 14.5px; }
+  .hl-table:not(.hl-table-4) tbody th { width: 34%; }
+}

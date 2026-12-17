@@ -3,8 +3,23 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/hair-loss",
+      "destination": "/hair-loss-treatment/",
+      "permanent": true
+    },
+    {
+      "source": "/hair-loss/",
+      "destination": "/hair-loss-treatment/",
+      "permanent": true
     }
   ]
 }
