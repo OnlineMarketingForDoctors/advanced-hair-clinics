@@ -974,3 +974,5 @@ body.lb-open { overflow: hidden; }
   .best-item .best-n, .choose-item .best-n { grid-row: 1 / span 2; min-width: 40px; height: 40px; font-size: 14px; margin: 0; }
   .best-item h3, .choose-item h3 { font-size: 18px; }
 }
+/* FAQ questions are H3s (SEO doc) but keep the accordion look */
+.faq-list summary .faq-q { font: inherit; letter-spacing: inherit; color: inherit; margin: 0; }
