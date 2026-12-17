@@ -895,3 +895,82 @@ body.lb-open { overflow: hidden; }
 /* Journey rail sized to all the steps, so it does not stop at the edge of the visible strip */
 .journey.is-native .journey-track::before { right: auto; width: var(--rail-w, calc(100% - 2 * max(var(--gutter), calc((100vw - var(--max)) / 2)))); }
 .journey.is-native .journey-track::after { max-width: var(--rail-w, none); }
+
+/* ==========================================================
+   SEO content (Signature FUE copy, Nov 2026)
+   ========================================================== */
+/* Hero: the doc's H2 under the new H1 */
+.hero-h2 {
+  margin-top: 4px; font-family: var(--display); font-weight: 600;
+  font-size: clamp(16px, 1.25vw, 19px); line-height: 1.35; color: var(--teal-soft); max-width: 34em;
+  opacity: 0; transform: translateY(16px); transition: opacity .9s var(--ease), transform .9s var(--ease);
+}
+.is-loaded .hero-h2 { opacity: 1; transform: none; transition-delay: .8s; }
+
+/* Intro + qualifications */
+.seo-intro {
+  max-width: var(--max); margin: 0 auto; padding: clamp(80px, 9vw, 130px) var(--gutter) 0;
+  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: center;
+}
+.si-text { display: grid; gap: 16px; }
+.si-text > p:not(.kicker) { color: var(--slate); font-size: 17px; max-width: 36em; }
+.si-text > .si-lead { color: var(--ink); font-size: clamp(18px, 1.45vw, 21px); line-height: 1.5; }
+.si-text > .si-note { color: var(--teal-deep); font-weight: 600; }
+.si-card { background: #fff; border-radius: var(--r-lg); box-shadow: var(--shadow-md); padding: clamp(24px, 3vw, 36px); }
+.si-card-h { font-family: var(--display); font-weight: 600; font-size: clamp(21px, 1.8vw, 26px); letter-spacing: -0.02em; margin-bottom: 14px; }
+.si-facts > div { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 14px; padding: 13px 0; border-top: 1px solid var(--mist); }
+.si-facts dt { font-size: 12.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--teal-deep); padding-top: 2px; }
+.si-facts dd { font-size: 15.5px; line-height: 1.5; color: var(--ink); }
+
+/* Complex and specialist cases: h2 styled like the old h3 */
+.special-head .special-h { font-family: var(--display); font-weight: 600; font-size: clamp(24px, 2.2vw, 32px); letter-spacing: -0.02em; line-height: 1.12; }
+.special-note { color: #E4DEF2; font-size: 15.5px; }
+
+/* What makes Signature FUE different: four steps in a 2 x 2 grid */
+.sig-steps.sig-steps-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.sig-detail { color: #E4DEF2; font-size: 15.5px; max-width: 40em; }
+
+/* Meet: memberships list */
+.memberships { display: grid; gap: 6px; }
+.memberships li { position: relative; padding-left: 18px; font-size: 14.5px; line-height: 1.45; color: #DCD5EC; }
+.memberships li::before { content: ""; position: absolute; left: 0; top: .55em; width: 7px; height: 7px; border-radius: 50%; background: var(--teal-soft); }
+
+/* Why one of the best / How to choose: numbered cards */
+.best-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 22px); }
+.best-item, .choose-item { position: relative; }
+.best-n {
+  display: inline-grid; place-items: center; min-width: 44px; height: 44px; padding: 0 10px; border-radius: 99px;
+  font-family: var(--display); font-weight: 600; font-size: 15px; color: #fff;
+  background: var(--grad-teal); box-shadow: 0 12px 24px -12px rgba(17,163,182,.7); justify-self: start; margin-bottom: 4px;
+}
+.best-note { margin-top: clamp(18px, 2vw, 26px); color: var(--slate); font-size: 17px; max-width: 48em; }
+.best { padding-bottom: clamp(70px, 8vw, 110px); }
+.choose { padding-bottom: clamp(70px, 8vw, 110px); }
+.choose-foot {
+  margin-top: clamp(18px, 2vw, 26px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 40px;
+  padding: clamp(22px, 3vw, 34px); border-radius: var(--r-lg); background: var(--ink); color: #E4DEF2; box-shadow: var(--shadow-lg);
+}
+.choose-foot p { max-width: 46em; font-size: 16px; line-height: 1.55; }
+.choose-foot strong { color: #fff; }
+
+/* Travelling: closing note */
+.abroad-note { color: #CFC7E2; font-size: 15px; max-width: 40em; margin-top: 6px; }
+
+/* FAQ answers with several paragraphs */
+.faq-list details p + p { margin-top: -10px; }
+
+@media (max-width: 1120px) {
+  .seo-intro { grid-template-columns: minmax(0, 1fr); }
+  .best-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .best-grid, .sig-steps.sig-steps-4 { grid-template-columns: minmax(0, 1fr); }
+  .si-facts > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .choose-foot .btn { width: 100%; justify-content: center; }
+}
+.hero-h2 { margin-bottom: 6px; }
+@media (max-width: 760px) {
+  .best-item, .choose-item { grid-template-columns: 40px minmax(0, 1fr); column-gap: 14px; row-gap: 4px; padding: 18px 18px 20px; }
+  .best-item .best-n, .choose-item .best-n { grid-row: 1 / span 2; min-width: 40px; height: 40px; font-size: 14px; margin: 0; }
+  .best-item h3, .choose-item h3 { font-size: 18px; }
+}

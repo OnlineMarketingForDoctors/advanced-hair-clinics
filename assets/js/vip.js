@@ -100,7 +100,7 @@
     { t: 'Exclusively by doctors, from start to finish', media: 'timelapse',
       p: ['At Advanced Hair Clinics a hair transplant is treated as what it is: a medical procedure. Local anaesthesia, extraction and implantation are performed only by doctors, never delegated to technicians.',
         isVip
-          ? 'With the Vekris Signature, Dr Vekris performs your procedure himself, supported by the doctors and nurses he has trained to his own standards.'
+          ? 'With Signature FUE, Dr Vekris performs your procedure himself, supported by the doctors and nurses he has trained to his own standards.'
           : 'Every doctor on the team was trained by Dr Vekris and works to the planning and hairline standards he created, so the same care goes into every graft whichever package you choose.'] },
     { t: 'Direct implantation with the Sharp Implanter', media: 'sharp-implanter',
       p: ['Grafts are placed in one step with the Sharp Implanter, without first opening holes in the recipient area. Its tip is less than 1 mm wide, for precise placement at the angle and direction of your natural hair growth.'],
