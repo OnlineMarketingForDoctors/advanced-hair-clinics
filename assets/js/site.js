@@ -27,7 +27,20 @@
     menu.hidden = !open;
     document.body.style.overflow = open ? 'hidden' : '';
   };
-  menuBtn.addEventListener('click', () => setMenu(menu.hidden));
+  // Desktop: once the page scrolls, the menu row folds away and the hamburger
+  // brings it back; on phones the hamburger opens the full-screen menu as before.
+  const desktop = matchMedia('(min-width: 1121px)');
+  const setNav = (open) => {
+    header.classList.toggle('nav-open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  menuBtn.addEventListener('click', () => {
+    if (desktop.matches) setNav(!header.classList.contains('nav-open'));
+    else setMenu(menu.hidden);
+  });
+  addEventListener('scroll', () => { if (desktop.matches && scrollY <= 40 && header.classList.contains('nav-open')) setNav(false); }, { passive: true });
+  desktop.addEventListener('change', () => { setNav(false); setMenu(false); });
   $$('a', menu).forEach((a) => a.addEventListener('click', () => setMenu(false)));
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) setMenu(false); });
 
