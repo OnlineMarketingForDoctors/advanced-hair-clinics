@@ -1418,3 +1418,32 @@ ul, ol { padding: 0; list-style: none; }
 /* The Greece banner fills the rest of the first column, ending level with the cards on the right */
 .mega-col:has(> .mega-card-greece) { display: flex; flex-direction: column; gap: 30px; }
 .mega-col .mega-card-greece { flex: 1 1 auto; }
+
+/* ==========================================================
+   Desktop header in two rows: logo + phone + booking button on top,
+   the main menu on its own row underneath (mobile header unchanged)
+   ========================================================== */
+@media (min-width: 1121px) {
+  :root { --header-h: 134px; }
+  .site-header { --nav-row: 52px; }
+  .site-header.is-scrolled { --header-h: 110px; --nav-row: 46px; }
+  .header-inner {
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: minmax(0, 1fr) var(--nav-row);
+    column-gap: 24px;
+  }
+  .brand { grid-row: 1; grid-column: 1; }
+  .header-actions { grid-row: 1; grid-column: 3; gap: 26px; }
+  .main-nav {
+    grid-row: 2; grid-column: 1 / -1; align-self: stretch;
+    display: flex; align-items: center;
+    border-top: 1px solid rgba(255, 255, 255, .12);
+  }
+  .main-nav > ul { justify-content: flex-start; gap: clamp(30px, 3.4vw, 60px); }
+  .mm-top, .main-nav > ul > li > a { font-size: 13.5px; letter-spacing: .09em; }
+  .header-phone { display: flex; }
+  .header-phone-number { font-size: 21px; }
+  .header-book { padding: 14px 26px; font-size: 13.5px; }
+  .header-phone-label { font-size: 11.5px; }
+  .brand img { width: clamp(170px, 13vw, 200px); }
+}
