@@ -976,3 +976,6 @@ body.lb-open { overflow: hidden; }
 }
 /* FAQ questions are H3s (SEO doc) but keep the accordion look */
 .faq-list summary .faq-q { font: inherit; letter-spacing: inherit; color: inherit; margin: 0; }
+
+/* Space before the white before-and-after band */
+.seo-intro { padding-bottom: clamp(80px, 9vw, 130px); }

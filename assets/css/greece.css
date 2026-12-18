@@ -834,3 +834,6 @@ body.lb-open { overflow: hidden; }
 }
 /* Breathing room before the dark Athens section */
 .gr-fue { padding-bottom: clamp(80px, 9vw, 130px); }
+
+/* Space before the white before-and-after band */
+.gr-intro { padding-bottom: clamp(80px, 9vw, 130px); }
