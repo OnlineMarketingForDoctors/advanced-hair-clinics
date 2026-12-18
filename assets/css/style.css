@@ -1407,3 +1407,14 @@ ul, ol { padding: 0; list-style: none; }
 /* Press ticker as its own row under the hero buttons (hair transplant and FUE pages) */
 .hero-content > .hero-press { margin-top: 38px; opacity: 0; transform: translateY(14px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: 1.35s; }
 .is-loaded .hero-content > .hero-press { opacity: 1; transform: none; }
+
+/* Mega menu: Hair transplant in Greece banner under "Contact Us" */
+.mega-col .mega-card-greece { min-height: 300px; margin-top: 4px; }
+.mega-card-greece img { object-position: 50% 30%; }
+.mega-card-greece .mc-t { font-size: 20px; line-height: 1.15; }
+@media (max-width: 1400px) { .mega-col .mega-card-greece { display: none; } }
+/* Keep the mega menu card text in the brand font (the press cards on Who we are also use .mc-p) */
+.mega-card .mc-p { font-family: var(--sans); font-size: 14px; line-height: 1.45; color: #DCD5EC; }
+/* The Greece banner fills the rest of the first column, ending level with the cards on the right */
+.mega-col:has(> .mega-card-greece) { display: flex; flex-direction: column; gap: 30px; }
+.mega-col .mega-card-greece { flex: 1 1 auto; }
