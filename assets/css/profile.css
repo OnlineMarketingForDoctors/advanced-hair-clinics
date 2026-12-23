@@ -52,6 +52,8 @@
 .confs-text { display: grid; gap: 16px; }
 .confs-text .kicker { margin-bottom: 0; }
 .confs-text p { color: #DCD5EC; }
+.confs-text a { color: var(--teal-soft); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.confs-text a:hover { color: #fff; }
 .confs-text .confs-note { font-size: 14px; color: var(--lilac); font-style: italic; }
 .confs-collage { position: relative; aspect-ratio: 1 / .95; }
 .confs-collage img { position: absolute; object-fit: cover; border-radius: var(--r-lg); box-shadow: 0 30px 60px -20px rgba(0,0,0,.6); }
