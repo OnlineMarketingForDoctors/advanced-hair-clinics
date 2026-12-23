@@ -72,7 +72,7 @@
 
   /* ---------- Services ---------- */
   const services = [
-    { n: 'FUE Hair Transplant', img: 'svc-fue', d: 'Individual hair follicles are extracted from the donor area and implanted one by one, exclusively by doctors, for a permanent, natural-looking result that follows the direction of your natural hair growth.' },
+    { n: 'FUE Hair Transplant', u: '/fue-hair-transplant/', img: 'svc-fue', d: 'Individual hair follicles are extracted from the donor area and implanted one by one, exclusively by doctors, for a permanent, natural-looking result that follows the direction of your natural hair growth.' },
     { n: 'Unshaven FUE Hair Transplant', img: 'svc-unshaven', d: 'Follicles are extracted by trimming only the donor area and placed without shaving the recipient area. A discreet procedure with an immediate return to everyday life.' },
     { n: 'Hair Transplant in Women', img: 'svc-women', d: 'Personalised planning for female hair loss, including Long Hair FUE, where follicles are extracted and implanted without cutting the existing hair, regardless of its length.' },
     { n: 'FUE Beard Transplant', img: 'svc-beard', d: 'Fuller, even beard density with follicles placed at the correct angle and direction, designed around the shape of your face.' },
@@ -95,6 +95,8 @@
     $('#service-name').textContent = s.n;
     $('#service-desc').textContent = s.d;
     $('#service-link').textContent = `Discover ${s.n}`;
+    $('#service-link').href = s.u || '#services';
+    $('#service-link').hidden = !s.u;
     sImg.classList.add('is-swapping');
     setTimeout(() => {
       sImg.src = `assets/img/gen/${s.img}.webp`;

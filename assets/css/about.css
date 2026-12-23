@@ -305,3 +305,11 @@
 .mc-link:hover .mc-foot svg { transform: translate(2px, -2px); }
 @media (max-width: 1120px) { .press-head { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 760px) { .mc { width: 82vw; } .mc-h { font-size: 19px; } }
+
+/* whole doctor card links to the profile */
+.doc { position: relative; }
+.doc-a { color: inherit; text-decoration: none; }
+.doc-a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.doc-a:focus-visible { outline: none; }
+.doc:has(.doc-a:focus-visible) { outline: 3px solid var(--teal); outline-offset: 3px; }
+.clinics-text .clinics-all { display: inline-block; margin-top: 26px; }
