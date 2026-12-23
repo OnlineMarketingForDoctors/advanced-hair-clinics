@@ -279,3 +279,9 @@
 }
 .mcard .yt-play { left: auto; right: 20px; top: 20px; margin: 0; width: 60px; height: 60px; }
 .training-track img { height: auto; }
+
+/* ---------- Dr Tsiatoura ---------- */
+.hero-tsiatoura .hero-img { object-position: 72% 50%; }
+@media (max-width: 760px) {
+  .hero-tsiatoura .hero-img { top: 64px; height: calc(66svh - 64px); object-position: 62% 0; }
+}
